@@ -1,0 +1,11 @@
+name: Sessions
+version: 1.0.0
+main: me.sessions.Sessions
+api-version: '1.21'
+commands:
+  sessions:
+    usage: /sessions <grinding|building> <time>  or  /sessions stop <grinding|building>
+    permission: sessions.admin
+permissions:
+  sessions.admin:
+    default: op
